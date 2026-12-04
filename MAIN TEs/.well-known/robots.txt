@@ -1,5 +1,5 @@
 # robots.txt - Toxic Echo studio (https://toxic-echo.studio/)
-# Revision-Date: 2026-11-21
+# Revision-Date: 2026-12-04
 # License (Search, LLMs, Media): Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)
 # License (General Content): Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)
 # License (Code): GNU General Public License v3.0 (GNU GPL v3)

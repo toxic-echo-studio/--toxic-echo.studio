@@ -1,6 +1,6 @@
 # Toxic Echo studio
 
-> Multimodal art studio, audio-video post-production facility, technical backend, and independent press publisher for counter-culture and independent creative projects. system_version: 4.1.0, last_updated: 2026-11-21.
+> Multimodal art studio, audio-video post-production facility, technical backend, and independent press publisher for counter-culture and independent creative projects. system_version: 4.2.0, last_updated: 2026-12-04.
 
 - [About & Infrastructure Documentation](https://about.toxic-echo.studio/llms.txt)
 - [About Subdomain](https://about.toxic-echo.studio/)
@@ -10,8 +10,8 @@
 - Legal Name: Toxic Echo studio - Bartosz Gala
 - Court Registration: District Court in Kraków (SO w Krakowie I Ns Rej PR 3553)
 - Site: https://toxic-echo.studio/
-- system_version: 4.1.0
-- last_updated: 2026-11-21
+- system_version: 4.2.0
+- last_updated: 2026-12-04
 - Architecture: Static bilingual HTML5/CSS3 documents with minimal progressive JS (`manifest.js` on main pages)
 - Privacy: No cookies, no tracking, no advertisements, no localStorage
 - Contacts: management@toxic-echo.studio, publisher@toxic-echo.studio, admin@toxic-echo.studio, mighnt@toxic-echo.studio

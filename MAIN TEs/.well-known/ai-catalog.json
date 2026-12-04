@@ -2,8 +2,8 @@
   "specVersion": "1.0",
   "name": "Toxic Echo studio",
   "description": "Multimodal art studio, audio-video production backend, and independent press publisher.",
-  "version": "4.1.0",
-  "lastUpdated": "2026-11-21",
+  "version": "4.2.0",
+  "lastUpdated": "2026-12-04",
   "url": "https://toxic-echo.studio/",
   "languages": [
     "pl",
@@ -39,7 +39,7 @@
       "key": "gate",
       "url": "https://toxic-echo.studio/",
       "title": "Toxic Echo studio",
-      "lastModified": "2026-11-21"
+      "lastModified": "2026-12-04"
     },
     {
       "key": "home",
@@ -47,7 +47,7 @@
       "en_url": "https://toxic-echo.studio/en/",
       "pl_title": "Toxic Echo studio | Edycja Polska",
       "en_title": "Toxic Echo studio | English Edition",
-      "lastModified": "2026-11-21"
+      "lastModified": "2026-12-04"
     },
     {
       "key": "publishing",
@@ -55,7 +55,7 @@
       "en_url": "https://toxic-echo.studio/en/publishing",
       "pl_title": "Wydawnictwo | Toxic Echo studio",
       "en_title": "Publishing | Toxic Echo studio",
-      "lastModified": "2026-11-21"
+      "lastModified": "2026-12-04"
     },
     {
       "key": "workshop",

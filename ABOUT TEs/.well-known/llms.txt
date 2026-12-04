@@ -1,6 +1,6 @@
 # Toxic Echo studio - About & Technical Infrastructure
 
-> Technical background, audio-video engineering workflow, digital sovereignty architecture, and editorial operations of Toxic Echo studio. system_version: 4.1.0, last_updated: 2026-11-21.
+> Technical background, audio-video engineering workflow, digital sovereignty architecture, and editorial operations of Toxic Echo studio. system_version: 4.2.0, last_updated: 2026-12-04.
 
 - [Parent Studio](https://toxic-echo.studio/)
 - [About Subdomain](https://about.toxic-echo.studio/)
@@ -9,8 +9,8 @@
 - Brand: Toxic Echo studio
 - Subdomain: https://about.toxic-echo.studio/
 - Parent Site: https://toxic-echo.studio/
-- system_version: 4.1.0
-- last_updated: 2026-11-21
+- system_version: 4.2.0
+- last_updated: 2026-12-04
 - Profile: Civilian multimodal art studio, audio-video production, post-production, and independent web engineering
 - Architecture: Static bilingual HTML5/CSS3 documents with 0 B custom tracking scripts
 - Privacy: No cookies, no analytics tracking, no advertisements, no localStorage

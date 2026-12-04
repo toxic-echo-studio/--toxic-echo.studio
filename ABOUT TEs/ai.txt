@@ -1,6 +1,6 @@
 # ai.txt - Toxic Echo studio (https://about.toxic-echo.studio/)
-# Version: 4.1.0
-# Last-Updated: 2026-11-21
+# Version: 4.2.0
+# Last-Updated: 2026-12-04
 # License (Search, LLMs, Media): CC BY-ND 4.0
 # License (General Content): CC BY-NC-ND 4.0
 # License (Code): GNU GPL v3

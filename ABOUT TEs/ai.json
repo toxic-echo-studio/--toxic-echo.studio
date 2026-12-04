@@ -42,8 +42,8 @@
     "public_key_url": "https://about.toxic-echo.studio/.well-known/ai.pub"
   },
   "metadata": {
-    "version": "4.1.0",
-    "last_updated": "2026-11-21",
+    "version": "4.2.0",
+    "last_updated": "2026-12-04",
     "languages": [
       "pl-PL",
       "en-US"

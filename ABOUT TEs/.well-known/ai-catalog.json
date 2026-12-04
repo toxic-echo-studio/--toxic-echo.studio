@@ -2,8 +2,8 @@
   "specVersion": "1.0",
   "name": "Toxic Echo studio - About",
   "description": "Civilian audio-video engineering backend, hardware/software stack, and digital sovereignty architecture of Toxic Echo studio.",
-  "version": "4.1.0",
-  "lastUpdated": "2026-11-21",
+  "version": "4.2.0",
+  "lastUpdated": "2026-12-04",
   "url": "https://about.toxic-echo.studio/",
   "languages": [
     "pl",
@@ -37,7 +37,7 @@
       "key": "gate",
       "url": "https://about.toxic-echo.studio/",
       "title": "O nas / About Us | Toxic Echo studio",
-      "lastModified": "2026-11-21"
+      "lastModified": "2026-12-04"
     },
     {
       "key": "about",
@@ -45,7 +45,7 @@
       "en_url": "https://about.toxic-echo.studio/en/",
       "pl_title": "O nas | Toxic Echo studio",
       "en_title": "About Us | Toxic Echo studio",
-      "lastModified": "2026-11-21"
+      "lastModified": "2026-12-04"
     }
   ],
   "entries": [
