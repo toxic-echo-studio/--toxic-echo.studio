@@ -926,6 +926,317 @@ body.page-404 a {
     outline: none;
 }
 
+/* --- WARSZTAT / WORKSHOP --- */
+
+.workshop-section {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto 40px auto;
+    box-sizing: border-box;
+}
+
+.workshop-section-heading {
+    border-bottom: 2px solid #00ff00;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    color: #00ff00;
+    text-align: left;
+    font-size: 1.35rem;
+}
+
+.workshop-legend-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.status-legend-card {
+    background: #050505;
+    border: 1px solid #333333;
+    padding: 18px 20px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.status-legend-card--stable {
+    border-color: #00ff00;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.15);
+}
+
+.status-legend-card--sandbox {
+    border-color: #ff007f;
+    box-shadow: 0 0 10px rgba(255, 0, 127, 0.15);
+}
+
+.status-legend-card--rig {
+    border-color: #00e5ff;
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.15);
+}
+
+.status-legend-card p {
+    margin: 10px 0 0 0;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: #d8d8d8;
+}
+
+.status-badge {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    padding: 3px 8px;
+    border: 1px solid currentColor;
+}
+
+.status-badge--stable {
+    color: #00ff00;
+    background: rgba(0, 255, 0, 0.08);
+}
+
+.status-badge--sandbox {
+    color: #ff007f;
+    background: rgba(255, 0, 127, 0.08);
+}
+
+.status-badge--rig {
+    color: #00e5ff;
+    background: rgba(0, 229, 255, 0.08);
+}
+
+.status-badge--stage {
+    color: #ffd000;
+    background: rgba(255, 208, 0, 0.08);
+}
+
+.tools-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+}
+
+.tool-card {
+    background: #050505;
+    border: 1px solid #ff007f;
+    box-shadow: 0 0 12px rgba(255, 0, 127, 0.22);
+    padding: 24px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.tool-card-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px dashed #333333;
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+}
+
+.tool-title {
+    margin: 0;
+    font-size: 1.4rem;
+    color: #ffffff;
+    text-align: left;
+    letter-spacing: 1px;
+}
+
+.tool-title a {
+    color: #00ff00;
+    text-decoration: none;
+}
+
+.tool-title a:hover,
+.tool-title a:focus-visible {
+    color: #ff007f;
+    text-decoration: underline;
+    outline: none;
+}
+
+.tool-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.tool-short-desc {
+    margin: 0 0 16px 0;
+    font-size: 0.98rem;
+    line-height: 1.6;
+    color: #e0e0e0;
+}
+
+.tool-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.tool-repo-link {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid #00ff00;
+    color: #00ff00;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: bold;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.tool-repo-link:hover,
+.tool-repo-link:focus-visible {
+    background: #00ff00;
+    color: #000000;
+    outline: none;
+}
+
+details.tool-details {
+    border-top: 1px dashed #333333;
+    padding-top: 12px;
+}
+
+details.tool-details > summary {
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5ch;
+    color: #00ff00;
+    font-size: 0.9rem;
+    font-weight: bold;
+    padding: 6px 12px;
+    border: 1px solid #00ff00;
+    background: rgba(0, 255, 0, 0.05);
+}
+
+details.tool-details > summary::-webkit-details-marker {
+    display: none;
+}
+
+details.tool-details > summary::before {
+    content: ">";
+    display: inline-block;
+    transition: transform 0.2s ease;
+}
+
+details.tool-details[open] > summary::before {
+    transform: rotate(90deg);
+}
+
+details.tool-details > summary:hover,
+details.tool-details > summary:focus-visible {
+    background: #00ff00;
+    color: #000000;
+    outline: none;
+}
+
+.tool-details-body {
+    margin-top: 16px;
+    padding: 18px;
+    background: #0a0a0a;
+    border: 1px solid #222222;
+    color: #d8d8d8;
+    font-size: 0.92rem;
+    line-height: 1.65;
+}
+
+.tool-details-body p {
+    margin: 0 0 12px 0;
+}
+
+.tool-details-body p:last-of-type {
+    margin-bottom: 16px;
+}
+
+.tool-figure {
+    margin: 16px 0 0 0;
+    text-align: center;
+}
+
+.tool-screenshot {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid #ff007f;
+    box-shadow: 0 0 14px rgba(255, 0, 127, 0.2);
+}
+
+.tool-figcaption {
+    margin-top: 8px;
+    font-size: 0.8rem;
+    color: #a8a8a8;
+}
+
+.tool-figcaption a {
+    color: #00ff00;
+}
+
+/* --- STOPKA: ROZWIJANA LICENCJA WARSZTATU --- */
+
+.footer-license-wrap {
+    margin: 0 auto 14px auto;
+    max-width: 850px;
+    text-align: center;
+}
+
+details.footer-license {
+    display: inline-block;
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+details.footer-license > summary {
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5ch;
+    font-size: 0.82rem;
+    color: #ff007f;
+    padding: 6px 14px;
+    border: 1px solid #333333;
+    letter-spacing: 0.5px;
+}
+
+details.footer-license > summary::-webkit-details-marker {
+    display: none;
+}
+
+details.footer-license > summary::before {
+    content: "+";
+    font-weight: bold;
+    color: #00ff00;
+}
+
+details.footer-license[open] > summary::before {
+    content: "-";
+}
+
+details.footer-license > summary:hover,
+details.footer-license > summary:focus-visible {
+    border-color: #ff007f;
+    color: #ffffff;
+    outline: none;
+}
+
+.footer-license-body {
+    margin-top: 12px;
+    padding: 16px 20px;
+    background: #050505;
+    border: 1px solid #ff007f;
+    color: #d8d8d8;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
         animation-duration: 0.01ms !important;

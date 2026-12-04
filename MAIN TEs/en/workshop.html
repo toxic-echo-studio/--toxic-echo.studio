@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-version="4.1.0" data-build="20261204" data-system="Toxic Echo Studio">
+<head>
+    <!-- Encoding & viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+    <!-- Preload key assets -->
+    <link rel="preload" as="image" href="../img/TEsLogo.webp" fetchpriority="high">
+    <link rel="preconnect" href="https://emo-changeling.xyz" crossorigin>
+    <link rel="preload" href="../css/style.css?v=20261204" as="style">
+
+    <meta name="theme-color" content="#000000">
+
+    <!-- Canonical URL & hreflang -->
+    <link rel="canonical" href="https://toxic-echo.studio/en/workshop">
+    <link rel="alternate" hreflang="pl" href="https://toxic-echo.studio/pl/warsztat">
+    <link rel="alternate" hreflang="en" href="https://toxic-echo.studio/en/workshop">
+    <link rel="alternate" hreflang="x-default" href="https://toxic-echo.studio/pl/warsztat">
+
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs Directory">
+    <link rel="author" type="text/plain" href="/humans.txt" title="Humans">
+
+    <!-- Description & author metadata -->
+    <meta name="description" content="Toxic Echo studio Workshop: in-house tools, scripts, LUTs, and code built for our own production and system workflows.">
+    <meta name="author" content="Mighn Taghor - Toxic Echo Studio">
+    <meta name="version" content="4.1.0">
+    <meta name="revision-date" content="2026-12-04">
+
+    <title>Workshop | Toxic Echo studio</title>
+    <meta name="application-name" content="Toxic Echo studio">
+    <meta name="msapplication-TileImage" content="/web-app-manifest-192x192.png">
+    <meta name="msapplication-TileColor" content="#000000">
+
+    <!-- Service icons -->
+    <link rel="icon" type="image/png" href="/favicon-48x48.png" sizes="48x48">
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/png" href="/favicon.png" sizes="192x192">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Open Graph & Twitter Card -->
+    <meta property="og:title" content="Workshop | Toxic Echo studio">
+    <meta property="og:site_name" content="Toxic Echo studio">
+    <meta property="og:description" content="Tools, scripts, LUTs, and code written for our own workflows. Drafts, testing grounds, and battle-tested hacks.">
+    <meta property="og:image" content="https://toxic-echo.studio/img/og-studio.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Toxic Echo studio - Workshop of tools, scripts and code">
+    <meta property="og:url" content="https://toxic-echo.studio/en/workshop">
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Workshop | Toxic Echo studio">
+    <meta name="twitter:description" content="Tools, scripts, LUTs, and code written for our own workflows.">
+    <meta name="twitter:image" content="https://toxic-echo.studio/img/og-studio.jpg">
+    <meta name="twitter:image:alt" content="Toxic Echo studio - Workshop of tools, scripts and code">
+
+    <link rel="stylesheet" href="../css/style.css?v=20261204">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <!-- Schema.org Entity Authority Graph -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://toxic-echo.studio/#website",
+      "url": "https://toxic-echo.studio/",
+      "name": "Toxic Echo studio",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://toxic-echo.studio/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://toxic-echo.studio/en/workshop#webpage",
+      "url": "https://toxic-echo.studio/en/workshop",
+      "name": "Workshop - Toxic Echo studio",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://toxic-echo.studio/#website"
+      },
+      "mainEntity": {
+        "@id": "https://toxic-echo.studio/en/workshop#toxicvpn"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://toxic-echo.studio/#org",
+      "name": "Toxic Echo studio",
+      "legalName": "Toxic Echo studio - Bartosz Gala",
+      "url": "https://toxic-echo.studio/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://toxic-echo.studio/en/workshop#toxicvpn",
+      "name": "ToxicVPN",
+      "applicationCategory": "NetworkingApplication",
+      "operatingSystem": "Linux",
+      "softwareVersion": "beta",
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "url": "https://github.com/toxic-echo-studio/ToxicVPN",
+      "screenshot": "https://toxic-echo.studio/img/toxicvpn-gui.webp",
+      "description": "Lightweight Linux WireGuard GUI with per-app split tunneling and a kill switch built on GTK3 and nftables.",
+      "author": {
+        "@id": "https://toxic-echo.studio/#org"
+      }
+    }
+  ]
+}
+</script>
+
+</head>
+<body>
+
+    <!-- Studio Main Header -->
+    <header class="main-header notranslate" translate="no">
+        <nav class="top-lang-switch notranslate" translate="no" aria-label="Language selection">
+            <a href="../pl/warsztat" class="lang-btn" hreflang="pl" lang="pl">PL</a>
+            <span class="lang-sep">|</span>
+            <span class="lang-btn active">EN</span>
+        </nav>
+        <div class="brand-container">
+            <a href="./" class="brand-logo-link" aria-label="Toxic Echo studio">
+                <img src="../img/TEsLogo.webp" width="130" height="130" alt="Toxic Echo studio logo" class="brand-logo" fetchpriority="high">
+            </a>
+            <h1 class="brand-title">
+                <span class="title-line-1">Toxic Echo</span>
+                <span class="title-line-2">studio</span>
+            </h1>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <h2>Workshop</h2>
+
+        <!-- Main Navigation Bar (Pure CSS without JS) -->
+        <nav class="nav-bar notranslate" translate="no" aria-label="Main navigation">
+            <a href="./" class="nav-link">Home</a>
+            <a href="https://about.toxic-echo.studio/en/" class="nav-link">About Us</a>
+            <a href="publishing" class="nav-link">Publishing</a>
+            <a href="workshop" class="nav-link active">Workshop</a>
+            <a href="./#manifest-footer" class="nav-link">Manifesto/FAQ</a>
+            <div class="nav-item-dropdown">
+                <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+                    PATRONAGE <span class="dropdown-arrow">&#9662;</span>
+                </button>
+                <div class="nav-dropdown-menu">
+                    <a href="https://emo-changeling.xyz/en/" class="nav-dropdown-item" target="_blank" rel="noopener">Emo Changeling</a>
+                    <a href="https://tx2.emo-changeling.xyz/" class="nav-dropdown-item" target="_blank" rel="sponsored nofollow noopener">TX2 Unofficial</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Intro Box -->
+        <div class="lead-info-box">
+            <p>
+                Tools, scripts, LUTs, and code written for our own workflows. We share whatever turned out well enough that keeping it locked on local drives felt like a waste. Work-in-progress builds, testing grounds, and ready-made hacks - grab, test, modify.
+            </p>
+        </div>
+
+        <!-- Status Legend -->
+        <section class="workshop-section" aria-labelledby="status-legend-heading">
+            <h3 id="status-legend-heading" class="workshop-section-heading">Project Categories &amp; Statuses</h3>
+            <div class="workshop-legend-grid">
+                <article class="status-legend-card status-legend-card--stable">
+                    <span class="status-badge status-badge--stable">[STABLE]</span>
+                    <p>
+                        Battle-tested in production and proven on live projects. Drop it straight into your pipeline without worrying it will blow up your work.
+                    </p>
+                </article>
+                <article class="status-legend-card status-legend-card--sandbox">
+                    <span class="status-badge status-badge--sandbox">[SANDBOX / TESTING]</span>
+                    <p>
+                        Fresh code and early builds straight from the bench. Run it at your own risk and let us know what broke and why.
+                    </p>
+                </article>
+                <article class="status-legend-card status-legend-card--rig">
+                    <span class="status-badge status-badge--rig">[WORKS ON OUR RIG]</span>
+                    <p>
+                        Built strictly for our hardware, our OS, and our weird habits, so we make no promises it will run on your setup without tweaking the config.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Tools List -->
+        <section class="workshop-section" aria-labelledby="tools-list-heading">
+            <h3 id="tools-list-heading" class="workshop-section-heading">Tools &amp; Repositories</h3>
+            <div class="tools-list">
+
+                <!-- Entry 1: ToxicVPN -->
+                <article class="tool-card">
+                    <header class="tool-card-header">
+                        <h4 class="tool-title">
+                            <a href="https://github.com/toxic-echo-studio/ToxicVPN" target="_blank" rel="noopener">ToxicVPN</a>
+                        </h4>
+                        <div class="tool-badges">
+                            <span class="status-badge status-badge--sandbox">[SANDBOX / TESTING]</span>
+                            <span class="status-badge status-badge--stage">Status: beta</span>
+                        </div>
+                    </header>
+
+                    <p class="tool-short-desc">
+                        Lightweight Linux WireGuard GUI with sensible split tunneling and a kill switch. Built solely because apparently nobody bothered to approach this properly and write something without a bloated Electron beast in the background - so we built it ourselves.
+                    </p>
+
+                    <div class="tool-actions">
+                        <a href="https://github.com/toxic-echo-studio/ToxicVPN" target="_blank" rel="noopener" class="tool-repo-link">GitHub: toxic-echo-studio/ToxicVPN</a>
+                    </div>
+
+                    <details class="tool-details">
+                        <summary>Details, full description &amp; screenshot</summary>
+                        <div class="tool-details-body">
+                            <p>
+                                We were looking for a Linux WireGuard client that doesn't drag half a gigabyte of useless libraries along with it, supports proper per-application split tunneling, and doesn't leak packets on disconnect. Since the market offers either clunky terminal scripts or bloated suites where basic features work on a wing and a prayer, we sat down and wrote our own tool using GTK3 and nftables.
+                            </p>
+                            <p>
+                                The app is straightforward, relies on plain .conf config files (no vendor lock-in), ships with built-in diagnostics, and lets you bypass the tunnel or route specific programs through it with a single click.
+                            </p>
+                            <p>
+                                <strong>Looking for people to get their hands dirty:</strong><br>
+                                It runs daily on our Debian + XFCE setup, but we want to see how it behaves across other configs, distros, and desktop environments. Grab the source or a ready-made .deb package from GitHub, fire it up, and try to break it. If something crashes, fails with your VPN provider, or you have ideas on what to improve - open an Issue on the repository or reach out to us directly. (License: GNU GPL v3.0 - full documentation and install instructions are in the GitHub README).
+                            </p>
+                            <figure class="tool-figure">
+                                <a href="../img/toxicvpn-gui.webp" target="_blank" rel="noopener">
+                                    <img src="../img/toxicvpn-gui.webp" width="1024" height="761" loading="lazy" decoding="async" alt="ToxicVPN - WireGuard Manager GUI for Linux" class="tool-screenshot">
+                                </a>
+                                <figcaption class="tool-figcaption">
+                                    ToxicVPN interface (GTK3 + nftables). <a href="../img/toxicvpn-gui.webp" target="_blank" rel="noopener">Open full screenshot in a new tab</a>.
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </details>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Social Icons Row -->
+        <div class="social-container notranslate" translate="no">
+            <a href="https://tt.toxic-echo.studio/" rel="me" aria-label="TikTok">
+                <img src="../img/tiktok_link.svg" loading="lazy" width="48" height="48" alt="TikTok" class="social-icon">
+            </a>
+            <a href="https://yt.toxic-echo.studio/" rel="me" aria-label="YouTube">
+                <img src="../img/YouTube_link.svg" loading="lazy" width="48" height="48" alt="YouTube" class="social-icon">
+            </a>
+            <a href="https://emo-changeling.xyz/en/" rel="me" aria-label="Emo Changeling">
+                <img src="../img/EmoChangeling.svg" loading="lazy" width="48" height="48" alt="Emo-Changeling" class="social-icon">
+            </a>
+            <a href="https://tx2.emo-changeling.xyz/" target="_blank" rel="sponsored nofollow noopener" aria-label="TX2 Unofficial - Media Patronage">
+                <img src="../img/tx2_link.png" loading="lazy" width="48" height="48" alt="TX2 Unofficial" class="social-icon">
+            </a>
+            <a href="https://www.behance.net/mighntaghor" rel="me" aria-label="Behance">
+                <img src="../img/Behance.svg" loading="lazy" width="48" height="48" alt="Behance" class="social-icon">
+            </a>
+            <a href="https://www.linkedin.com/company/toxic-echo-studio" rel="me" aria-label="LinkedIn">
+                <img src="../img/LinkedIn.svg" loading="lazy" width="48" height="48" alt="LinkedIn" class="social-icon">
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer with expandable license notice -->
+    <footer>
+        <div class="footer-license-wrap">
+            <details class="footer-license">
+                <summary>RULES OF THE GAME (LICENSE):</summary>
+                <div class="footer-license-body">
+                    By default, everything we drop here (LUTs, presets, packs) is released under CC BY-NC 4.0 - use it in non-commercial projects and credit us as the source. Exceptions are programs and scripts with their own license embedded in the file or on our GitHub (whatever is in the repo applies there, most often GNU GPL v3.0).
+                </div>
+            </details>
+        </div>
+        <a href="mailto:management@toxic-echo.studio" class="email-line">management@toxic-echo.studio</a>
+    </footer>
+
+</body>
+</html>

@@ -30,6 +30,8 @@ pages:
   en_home: "https://toxic-echo.studio/en/"
   pl_publishing: "https://toxic-echo.studio/pl/wydawnictwo"
   en_publishing: "https://toxic-echo.studio/en/publishing"
+  pl_workshop: "https://toxic-echo.studio/pl/warsztat"
+  en_workshop: "https://toxic-echo.studio/en/workshop"
 entity:
   name: "Toxic Echo studio"
   legal_name: "Toxic Echo studio - Bartosz Gala"

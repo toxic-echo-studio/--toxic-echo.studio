@@ -48,6 +48,20 @@
           "languages": [
             "en"
           ]
+        },
+        "/pl/warsztat": {
+          "title": "Warsztat - Toxic Echo Studio (Polski)",
+          "description": "Narzędzia, skrypty, LUT-y i kod pisany pod własne procesy studia.",
+          "languages": [
+            "pl"
+          ]
+        },
+        "/en/workshop": {
+          "title": "Workshop - Toxic Echo Studio (English)",
+          "description": "Tools, scripts, LUTs, and code written for our own workflows.",
+          "languages": [
+            "en"
+          ]
         }
       }
     },
